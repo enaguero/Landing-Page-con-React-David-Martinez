@@ -37,7 +37,6 @@ const cardsData = [
             <div className="container px-4 px-lg-5 mt-5">
                 <Jumbotron />
                 <div className="row gx-4 gx-lg-5">
-                    {/* Usamos map para renderizar las tarjetas dinámicamente */}
                     {cardsData.map((card, index) => (
                         <div className="col-md-6 col-lg-3 mb-5" key={index}>
                             <Card

@@ -1,4 +1,3 @@
-/* 1. EL FONDO DINÁMICO QUE RECORDAMOS */
 body {
     margin: 0;
     padding: 0;
@@ -17,7 +16,6 @@ body {
     100% { background-position: 0% 50%; }
 }
 
-/* 2. EFECTO CRISTAL (Jumbotron y Cards) */
 .card, .bg-light.rounded-3 {
     background: rgba(255, 255, 255, 0.15) !important; 
     backdrop-filter: blur(15px) saturate(160%); 
@@ -27,29 +25,25 @@ body {
     color: white !important;
 }
 
-/* Ajuste de legibilidad para los textos sobre el cristal */
 .display-5, .fs-4, .card-title, .card-text {
     color: white !important;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
 }
 
-/* 3. IMÁGENES (Efecto Pixel Art y Círculo) */
 .card-img-top {
     object-fit: cover;
     height: 180px;
-    image-rendering: pixelated; /* Para que el Pixel Art se vea nítido */
+    image-rendering: pixelated; 
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
     transition: transform 0.4s ease;
 }
 
-/* Estilo para la imagen circular del Jumbotron */
 .rounded-circle {
     border: 4px solid rgba(255, 255, 255, 0.5);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-/* 4. INTERACTIVIDAD (Hover) */
 .card:hover {
     transform: translateY(-12px);
     background: rgba(255, 255, 255, 0.25) !important;
@@ -60,7 +54,6 @@ body {
     transform: scale(1.1);
 }
 
-/* 5. NAVBAR Y BOTONES */
 .navbar {
     background: rgba(0, 0, 0, 0.8) !important;
     backdrop-filter: blur(10px);

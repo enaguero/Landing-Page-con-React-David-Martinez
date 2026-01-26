@@ -19,16 +19,17 @@ const Card = ({ title, text, imageUrl, buttonText, buttonUrl }) => {
 Card.propTypes = {
     title: PropTypes.string,
     text: PropTypes.string,
-    imageUrl: PropTypes.string,
+    // CAMBIA ESTA LÍNEA:
+    imageUrl: PropTypes.oneOfType([PropTypes.string, PropTypes.object]), 
     buttonText: PropTypes.string,
     buttonUrl: PropTypes.string,
 };
 
 Card.defaultProps = {
-    title: "Card title",
-    text: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita, rerum!",
-    imageUrl: "https://via.placeholder.com/500x325", // Imagen por defecto
-    buttonText: "Find Out More!",
+    title: "Próximamente",
+    text: "Estamos preparando un nuevo juego indie para ti. ¡Vuelve pronto!",
+    imageUrl: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500",
+    buttonText: "Más info",
     buttonUrl: "#",
 };
 
