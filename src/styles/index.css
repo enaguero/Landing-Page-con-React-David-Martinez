@@ -1,11 +1,78 @@
-/* 
+/* 1. EL FONDO DINÁMICO QUE RECORDAMOS */
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    background-attachment: fixed;
+    font-family: sans-serif;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
 
-*/
+/* 2. EFECTO CRISTAL (Jumbotron y Cards) */
+.card, .bg-light.rounded-3 {
+    background: rgba(255, 255, 255, 0.15) !important; 
+    backdrop-filter: blur(15px) saturate(160%); 
+    -webkit-backdrop-filter: blur(15px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 20px !important;
+    color: white !important;
+}
+
+/* Ajuste de legibilidad para los textos sobre el cristal */
+.display-5, .fs-4, .card-title, .card-text {
+    color: white !important;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 3. IMÁGENES (Efecto Pixel Art y Círculo) */
+.card-img-top {
+    object-fit: cover;
+    height: 180px;
+    image-rendering: pixelated; /* Para que el Pixel Art se vea nítido */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    transition: transform 0.4s ease;
+}
+
+/* Estilo para la imagen circular del Jumbotron */
+.rounded-circle {
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* 4. INTERACTIVIDAD (Hover) */
+.card:hover {
+    transform: translateY(-12px);
+    background: rgba(255, 255, 255, 0.25) !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+/* 5. NAVBAR Y BOTONES */
+.navbar {
+    background: rgba(0, 0, 0, 0.8) !important;
+    backdrop-filter: blur(10px);
+}
+
+.btn-primary {
+    border-radius: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
