@@ -19,7 +19,6 @@ const Card = ({ title, text, imageUrl, buttonText, buttonUrl }) => {
 Card.propTypes = {
     title: PropTypes.string,
     text: PropTypes.string,
-    // CAMBIA ESTA LÍNEA:
     imageUrl: PropTypes.oneOfType([PropTypes.string, PropTypes.object]), 
     buttonText: PropTypes.string,
     buttonUrl: PropTypes.string,
