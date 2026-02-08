@@ -17,11 +17,11 @@ const Card = ({ title, text, imageUrl, buttonText, buttonUrl }) => {
 };
 
 Card.propTypes = {
-    title: PropTypes.string,
-    text: PropTypes.string,
-    imageUrl: PropTypes.oneOfType([PropTypes.string, PropTypes.object]), 
-    buttonText: PropTypes.string,
-    buttonUrl: PropTypes.string,
+    title: PropTypes.string.isRequired,
+    text: PropTypes.string.isRequired,
+    imageUrl: PropTypes.oneOfType([PropTypes.string, PropTypes.object]).isRequired, 
+    buttonText: PropTypes.string.isRequired,
+    buttonUrl: PropTypes.string,  // Opcional, tiene default
 };
 
 Card.defaultProps = {
